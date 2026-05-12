@@ -1,4 +1,5 @@
 print(hello)
+# este programa tiene como funcion principal un menu en el cual hay varios submenus uno de ellos es de operaciones, mensajes y salir
 op = 0
 
 while op != 3:
