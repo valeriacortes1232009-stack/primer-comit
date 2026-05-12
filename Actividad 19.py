@@ -1,3 +1,4 @@
+print(hello)
 op = 0
 
 while op != 3:
